@@ -1,6 +1,6 @@
 ## 📅 4-12-23
 
-vanmiddag heb ik de eerste knopjes gemaakt. zoals deze. de animatie heb ik gemaakt met behulp van [webcode.tools](https://webcode.tools/css-generator/keyframe-animation)
+vanmiddag heb ik de eerste knopjes gemaakt. zoals deze. de animatie heb ik gemaakt met behulp van [webcode.tools](https://webcode.tools/css-generator/keyframe-animation), want hier ben ik nog niet heel goed in. 
 
 ```css
 a:nth-of-type(2) {
