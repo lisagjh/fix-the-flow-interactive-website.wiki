@@ -16,3 +16,9 @@ jelloBtn.addEventListener('mouseout', function() {
   jelloBtn.classList.remove('jelloHor')
 })
 ```
+
+#### 📅 5-12-2023
+
+Eerste versie van de [wireflow](https://github.com/lisagjh/fix-the-flow-wireflow/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F#wirelfow-v1) geschetst -> moet nog feedback van 2e jaars op krijgen
+
+
