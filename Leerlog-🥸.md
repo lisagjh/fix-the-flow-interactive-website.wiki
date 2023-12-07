@@ -24,7 +24,8 @@ Eerste versie van de [wireflow](https://github.com/lisagjh/fix-the-flow-wireflow
 
 #### 📅 6-12-2023
 
-werkende search bar gemaakt met [deze 'tutorial'](https://www.youtube.com/watch?v=IM3Nt20KkNc&ab_channel=HowToDev)
+werkende search bar gemaakt met [deze 'tutorial'](https://www.youtube.com/watch?v=IM3Nt20KkNc&ab_channel=HowToDev).
+Ik snap het nog niet helemaal, vooral de block en none dingen zijn nog erg vaag. Hier ga ik nog meer 
 
 ```js
 
